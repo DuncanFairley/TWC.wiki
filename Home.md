@@ -1,1 +1,1 @@
-Welcome to the TheWizardsChronicles wiki!
+Welcome to the TheWizardsChronicles wiki! Meow.
